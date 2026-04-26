@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#FFF5F7">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="24dp">
+
+        <!-- Header -->
+        <TextView
+            android:id="@+id/tvSettingsHeader"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pengaturan"
+            android:textSize="24sp"
+            android:textColor="@color/text_dark"
+            android:fontFamily="sans-serif-bold"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="24dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- Card: Pengaturan Umum -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/cardGeneral"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@color/white"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginTop="24dp"
+            android:padding="4dp"
+            app:layout_constraintTop_toBottomOf="@id/tvSettingsHeader"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <!-- Item: Notifikasi -->
+            <TextView
+                android:id="@+id/tvNotifIcon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🔔"
+                android:textSize="22sp"
+                android:padding="12dp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <TextView
+                android:id="@+id/tvNotifTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Notifikasi"
+                android:textSize="15sp"
+                android:textColor="@color/text_dark"
+                android:fontFamily="sans-serif-medium"
+                android:layout_marginEnd="8dp"
+                app:layout_constraintTop_toTopOf="@id/tvNotifIcon"
+                app:layout_constraintBottom_toBottomOf="@id/tvNotifIcon"
+                app:layout_constraintStart_toEndOf="@id/tvNotifIcon"
+                app:layout_constraintEnd_toStartOf="@id/tvNotifArrow1" />
+
+            <TextView
+                android:id="@+id/tvNotifArrow1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="›"
+                android:textSize="24sp"
+                android:textColor="@color/gray_500"
+                android:paddingEnd="16dp"
+                android:paddingTop="12dp"
+                android:paddingBottom="12dp"
+                app:layout_constraintTop_toTopOf="@id/tvNotifIcon"
+                app:layout_constraintBottom_toBottomOf="@id/tvNotifIcon"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <!-- Item: Reminder Haid -->
+            <TextView
+                android:id="@+id/tvReminderIcon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🩸"
+                android:textSize="22sp"
+                android:padding="12dp"
+                app:layout_constraintTop_toBottomOf="@id/tvNotifIcon"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <TextView
+                android:id="@+id/tvReminderTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Reminder Haid"
+                android:textSize="15sp"
+                android:textColor="@color/text_dark"
+                android:fontFamily="sans-serif-medium"
+                app:layout_constraintTop_toTopOf="@id/tvReminderIcon"
+                app:layout_constraintBottom_toBottomOf="@id/tvReminderIcon"
+                app:layout_constraintStart_toEndOf="@id/tvReminderIcon"
+                app:layout_constraintEnd_toStartOf="@id/tvNotifArrow2" />
+
+            <TextView
+                android:id="@+id/tvNotifArrow2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="›"
+                android:textSize="24sp"
+                android:textColor="@color/gray_500"
+                android:paddingEnd="16dp"
+                android:paddingTop="12dp"
+                android:paddingBottom="12dp"
+                app:layout_constraintTop_toTopOf="@id/tvReminderIcon"
+                app:layout_constraintBottom_toBottomOf="@id/tvReminderIcon"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <!-- Item: Bahasa -->
+            <TextView
+                android:id="@+id/tvLangIcon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🌐"
+                android:textSize="22sp"
+                android:padding="12dp"
+                app:layout_constraintTop_toBottomOf="@id/tvReminderIcon"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <TextView
+                android:id="@+id/tvLangTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Bahasa"
+                android:textSize="15sp"
+                android:textColor="@color/text_dark"
+                android:fontFamily="sans-serif-medium"
+                app:layout_constraintTop_toTopOf="@id/tvLangIcon"
+                app:layout_constraintBottom_toBottomOf="@id/tvLangIcon"
+                app:layout_constraintStart_toEndOf="@id/tvLangIcon"
+                app:layout_constraintEnd_toStartOf="@id/tvNotifArrow3" />
+
+            <TextView
+                android:id="@+id/tvNotifArrow3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="›"
+                android:textSize="24sp"
+                android:textColor="@color/gray_500"
+                android:paddingEnd="16dp"
+                android:paddingTop="12dp"
+                android:paddingBottom="12dp"
+                app:layout_constraintTop_toTopOf="@id/tvLangIcon"
+                app:layout_constraintBottom_toBottomOf="@id/tvLangIcon"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- Card: Data &amp; Privasi -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/cardPrivacy"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@color/white"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginTop="16dp"
+            android:padding="4dp"
+            app:layout_constraintTop_toBottomOf="@id/cardGeneral"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <TextView
+                android:id="@+id/tvDataIcon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🔒"
+                android:textSize="22sp"
+                android:padding="12dp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <TextView
+                android:id="@+id/tvDataTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Privasi &amp; Keamanan"
+                android:textSize="15sp"
+                android:textColor="@color/text_dark"
+                android:fontFamily="sans-serif-medium"
+                app:layout_constraintTop_toTopOf="@id/tvDataIcon"
+                app:layout_constraintBottom_toBottomOf="@id/tvDataIcon"
+                app:layout_constraintStart_toEndOf="@id/tvDataIcon"
+                app:layout_constraintEnd_toStartOf="@id/tvNotifArrow4" />
+
+            <TextView
+                android:id="@+id/tvNotifArrow4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="›"
+                android:textSize="24sp"
+                android:textColor="@color/gray_500"
+                android:paddingEnd="16dp"
+                android:paddingTop="12dp"
+                android:paddingBottom="12dp"
+                app:layout_constraintTop_toTopOf="@id/tvDataIcon"
+                app:layout_constraintBottom_toBottomOf="@id/tvDataIcon"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <TextView
+                android:id="@+id/tvExportIcon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📤"
+                android:textSize="22sp"
+                android:padding="12dp"
+                app:layout_constraintTop_toBottomOf="@id/tvDataIcon"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <TextView
+                android:id="@+id/tvExportTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Ekspor Data"
+                android:textSize="15sp"
+                android:textColor="@color/text_dark"
+                android:fontFamily="sans-serif-medium"
+                app:layout_constraintTop_toTopOf="@id/tvExportIcon"
+                app:layout_constraintBottom_toBottomOf="@id/tvExportIcon"
+                app:layout_constraintStart_toEndOf="@id/tvExportIcon"
+                app:layout_constraintEnd_toStartOf="@id/tvNotifArrow5" />
+
+            <TextView
+                android:id="@+id/tvNotifArrow5"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="›"
+                android:textSize="24sp"
+                android:textColor="@color/gray_500"
+                android:paddingEnd="16dp"
+                android:paddingTop="12dp"
+                android:paddingBottom="12dp"
+                app:layout_constraintTop_toTopOf="@id/tvExportIcon"
+                app:layout_constraintBottom_toBottomOf="@id/tvExportIcon"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- Card: Tentang -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/cardAbout"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@color/white"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginTop="16dp"
+            android:padding="4dp"
+            app:layout_constraintTop_toBottomOf="@id/cardPrivacy"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <TextView
+                android:id="@+id/tvAboutIcon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="💜"
+                android:textSize="22sp"
+                android:padding="12dp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <TextView
+                android:id="@+id/tvAboutTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Tentang SelamaodyTracker"
+                android:textSize="15sp"
+                android:textColor="@color/text_dark"
+                android:fontFamily="sans-serif-medium"
+                app:layout_constraintTop_toTopOf="@id/tvAboutIcon"
+                app:layout_constraintBottom_toBottomOf="@id/tvAboutIcon"
+                app:layout_constraintStart_toEndOf="@id/tvAboutIcon"
+                app:layout_constraintEnd_toStartOf="@id/tvNotifArrow6" />
+
+            <TextView
+                android:id="@+id/tvNotifArrow6"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="›"
+                android:textSize="24sp"
+                android:textColor="@color/gray_500"
+                android:paddingEnd="16dp"
+                android:paddingTop="12dp"
+                android:paddingBottom="12dp"
+                app:layout_constraintTop_toTopOf="@id/tvAboutIcon"
+                app:layout_constraintBottom_toBottomOf="@id/tvAboutIcon"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <TextView
+                android:id="@+id/tvVersionIcon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📱"
+                android:textSize="22sp"
+                android:padding="12dp"
+                app:layout_constraintTop_toBottomOf="@id/tvAboutIcon"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <TextView
+                android:id="@+id/tvVersionTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Versi Aplikasi"
+                android:textSize="15sp"
+                android:textColor="@color/text_dark"
+                android:fontFamily="sans-serif-medium"
+                app:layout_constraintTop_toTopOf="@id/tvVersionIcon"
+                app:layout_constraintBottom_toBottomOf="@id/tvVersionIcon"
+                app:layout_constraintStart_toEndOf="@id/tvVersionIcon"
+                app:layout_constraintEnd_toStartOf="@id/tvVersionVal" />
+
+            <TextView
+                android:id="@+id/tvVersionVal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1.0.0"
+                android:textSize="14sp"
+                android:textColor="@color/text_medium"
+                android:paddingEnd="16dp"
+                app:layout_constraintTop_toTopOf="@id/tvVersionIcon"
+                app:layout_constraintBottom_toBottomOf="@id/tvVersionIcon"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- Button Logout -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLogout"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:text="Keluar"
+            android:textAllCaps="false"
+            android:textSize="15sp"
+            android:textColor="@color/pink_500"
+            android:fontFamily="sans-serif-medium"
+            android:backgroundTint="@null"
+            android:background="@drawable/bg_btn_outline"
+            android:stateListAnimator="@null"
+            android:elevation="0dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginTop="24dp"
+            app:cornerRadius="50dp"
+            app:layout_constraintTop_toBottomOf="@id/cardAbout"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</ScrollView>
